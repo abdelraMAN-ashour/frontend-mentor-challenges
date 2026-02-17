@@ -1,0 +1,55 @@
+
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+}
+.overlay{
+    
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.681);
+}
+
+
+.product{
+    max-width: 30em;
+    position: relative;
+    z-index: 9999;
+}
+.product>button{
+    position: relative;
+    left: 100%;
+    transform: translate(-100%,-100%);
+}
+.product>button path{
+    fill: var(--White);
+}
+.product>button:hover path{
+    fill: var(--Orange);
+}
+ 
+@media (max-height:550px) {
+    .container .product{
+        max-width: 24em;
+    }
+} 
+
+@media (max-width:1200px) {
+    .container .product{
+        transform: scale(0.8);
+    }
+}
+
+@media (max-width:600px) {
+    .container{
+        display: none;
+    }
+}

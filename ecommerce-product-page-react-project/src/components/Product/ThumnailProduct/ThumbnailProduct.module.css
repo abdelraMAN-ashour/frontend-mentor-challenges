@@ -1,0 +1,34 @@
+.container {
+  width: 7em;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  position: relative;
+  border: 2px solid transparent;
+}
+
+.activecont {
+  border: 2px solid var(--Orange);
+}
+
+.container .active {
+  opacity: 0.7;
+}
+
+.container img {
+  width: 100%;
+  display: block;
+}
+.overlay {
+  width: 100%;
+  height: 100%;
+  background-color: var(--Pale-orange);
+  position: absolute;
+  opacity: 0;
+  left: 0;
+  top: 0;
+}
+
+.container:hover .overlay {
+  background-color: var(--Pale-orange);
+  opacity: 0.5;
+}

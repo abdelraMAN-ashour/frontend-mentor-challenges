@@ -1,0 +1,39 @@
+
+
+.container p{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.container div{
+    background-color: var(--Orange);
+    height: 3px;
+    position: relative;
+    transform:translateY(-100%) scaleX(0);
+    transform-origin: center;
+    transition: transform 0.3s ease;
+}
+.container:hover div{
+    transform:translateY(-100%) scaleX(1);
+}
+.container li:hover{
+    color: var(--Very-dark-blue);
+}
+
+@media (max-width:1024px) {
+    .container div{
+        background-color: transparent;
+        height: 0;
+    }
+    .container{
+        color: var(--Very-dark-blue);
+    }
+}
+
+.set-active div{
+    transform:translateY(-100%) scaleX(1);
+}
+.set-active{
+    color: var(--Very-dark-blue);
+}

@@ -1,0 +1,113 @@
+
+
+.container{
+    height: 6em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid  var(--Grayish-blue);
+}
+
+.mobile-bars{
+    width: 1.5em;
+    height: 2em;
+    display: none;
+    gap: 5px;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    z-index: 999;
+}
+
+.mobile-bars span{
+    width: 100%;
+    display: block;
+    height: 3px;
+    background-color: var(--Dark-grayish-blue);
+    transform-origin: 0;
+    transition: transform 0.3s ease;
+}
+
+.container nav{
+    height: 100%;
+    display: flex;
+    gap: 20px;
+    color: var(--Dark-grayish-blue);
+    margin-left: 3em;
+    background-color: var(--White);
+    z-index: 995;
+}
+
+.avatar{
+    cursor: pointer;
+    width: 3em;
+    border: 3px solid transparent;
+}
+.active-avatar{
+    border: 3px solid var(--Orange);
+    border-radius: 50%;
+
+}
+
+.overlay{
+    display: none;
+    background-color: rgba(0, 0, 0, 0.526);
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    z-index: 990;
+}
+
+@media (max-width:1024px) {
+    .container nav{
+        visibility: hidden;
+        position: absolute;
+        width: 70%;
+        background-color:var(--White);
+        left: -100px;
+        top: 0;
+        margin: 0;
+        flex-direction: column;
+        padding: 6em 7em;
+        transition: left 0.1s ease ;
+    }
+    .container{
+        padding: 1em 1.5em;
+        height: 5em;
+        border-bottom: none;
+    }
+    .mobile-bars{
+        margin-right: 0.5em;
+        display: flex;
+    }
+    .overlay{
+        display: block;
+    }
+}
+@media (max-width:600px) {
+    .avatar{
+        width: 2em;
+    }
+    .container nav{
+        padding: 6em 1em;
+    }
+}
+.container .active{
+    display: flex;
+}
+.mobile-bars-rotate span:first-child{
+    transform: rotateZ(45deg) scaleX(1.1);
+}
+.mobile-bars-rotate span:last-child{
+    transform: rotateZ(-45deg) scaleX(1.1);
+}
+.mobile-bars-rotate span:nth-child(2){
+    transform: scaleX(0);
+    transform-origin: center;
+}
+.container .move-right{
+    left: 0;
+    visibility: visible;
+}

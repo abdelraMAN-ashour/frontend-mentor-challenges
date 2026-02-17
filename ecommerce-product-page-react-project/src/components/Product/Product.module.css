@@ -1,0 +1,111 @@
+.container {
+  padding: 0.5em;
+  margin-top: 4em;
+  flex-basis: 45%;
+}
+
+.Mcontainer{
+    max-width: 30em;
+    width: auto;
+   padding: 0;
+   margin: 0; 
+}
+
+.Mcontainer .thumbnails{
+    padding: 0 2em;
+}
+
+.Mcontainer .main-img{
+    margin-bottom: 2em;
+}
+
+.main-img {
+  position: relative;
+  margin-bottom: 1em;
+  width: 100%;
+}
+.main-img img {
+  display: block;
+  border-radius: var(--border-radius);
+  width: 100%;
+}
+
+.thumbnails {
+  display: flex;
+  justify-content: space-between;
+}
+
+.show-modal {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+}
+
+.btnPage{
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 3em;
+    height: 3em;
+    background-color: var(--White);
+    position: absolute;
+    top: 50%;
+    border-radius: 50%;
+    transform: translateX(-50%);
+}
+
+.btnPage:hover svg path{
+    stroke: var(--Orange);
+}
+
+.btnRight{
+    left: 90%;
+}
+.btnLeft{
+    left: 10%;
+}
+
+
+@media (max-width:600px) {
+    .show-modal{
+        display: none;
+    }
+    .container{
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        height: 20em;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+    }
+
+    .main-img{
+        margin-bottom: 0;
+    }
+
+    .main-img img{
+        border-radius: 0;
+    }
+    .thumbnails{
+        display: none;
+    }
+
+    .btnPage{
+        display: flex;
+    }
+}
+
+
+
+.Mcontainer .btnPage{
+    display: flex;
+}
+
+.Mcontainer .btnRight{
+    left: 100%;
+}
+.Mcontainer .btnLeft{
+    left: 0;
+}

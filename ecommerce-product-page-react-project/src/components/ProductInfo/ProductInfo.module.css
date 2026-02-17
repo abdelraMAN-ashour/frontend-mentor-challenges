@@ -1,0 +1,109 @@
+
+
+.container{
+    padding: 1em 2em;
+    max-width: 30em;
+}
+
+.container>p{
+    color: var(--Very-dark-blue);
+}
+
+.container>p:first-child{
+    color: var(--Dark-grayish-blue);
+    font-weight: 700;
+    margin-bottom: 1em;
+}
+
+.container h2{
+    color: var(--Very-dark-blue);
+    font-size: 2.5em;
+}
+
+.container .desc{
+    margin: 2em 0 1em;
+    color: var(--Dark-grayish-blue);
+}
+
+.container .newPrice{
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+    margin-bottom: 1em;
+    gap:20px;
+}
+
+.container .newPrice .price{
+    font-size: 1.5em;
+}
+
+.container .newPrice .dis{
+    height: 2em;
+    background-color: var(--Very-dark-blue);
+    color: var(--White);
+    border-radius: 5px ;
+    width: 3em;
+    font-size: 0.8em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container .oldPrice{
+    text-decoration: line-through;
+    color: var(--Dark-grayish-blue);
+}
+
+.container .buttons{
+    display: flex;
+    gap: 10px;
+    height: 3em;
+    margin-top: 1em;
+}
+
+.container .buttons>button ,.container .count{
+    border-radius: var(--border-radius);
+    color: var(--Very-dark-blue);
+    font-weight: 700;
+}
+
+
+.container .buttons>button{
+    background-color: var(--Orange);
+    flex-basis: 65%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em
+}
+
+.container .buttons>button path{
+    fill: var(--Very-dark-blue);
+}
+
+.container .count{
+    background-color: var(--Light-grayish-blue);
+    flex-basis: 35%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1em;
+}
+
+.container button:hover {
+    opacity: 0.7;
+}
+
+@media (max-width:600px) {
+  .container .buttons{
+    flex-direction:  column;
+    height: auto;
+  }
+  .container .buttons>*{
+    flex-basis: auto;
+    min-height: 3.3em;
+  }
+  .container h2{
+    font-size: 1.8em;
+  }
+}

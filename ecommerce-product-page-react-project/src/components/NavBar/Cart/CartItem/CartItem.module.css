@@ -1,0 +1,39 @@
+.container{
+    display: flex;
+    align-items: center;
+    font-size: 0.8em;
+    gap: 15px;
+    margin-bottom: 1em;
+}
+
+.container button{
+    margin-left: auto;
+}
+
+.info>p{
+    margin-bottom: 0.2em;
+}
+
+.container img{
+    width: 3em;
+    border-radius: 5px;
+}
+
+.price span{
+    font-weight: 700;
+    color: var(--Very-dark-blue);
+}
+
+.container use{
+    fill: var(--Grayish-blue);
+}
+
+.container button:hover use{
+    fill: var(--Very-dark-blue);
+}
+
+@media (max-width:600px) {
+    .container{
+        font-size: 1em;
+    }
+}
