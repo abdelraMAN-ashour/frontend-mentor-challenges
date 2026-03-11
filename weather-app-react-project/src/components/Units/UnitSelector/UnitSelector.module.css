@@ -1,0 +1,32 @@
+.container{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.container button{
+    text-align: start;
+    border-radius: var(--small-border-radius);
+    padding: 0.5em;
+    color: var(--neutral-0);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.clicked{
+    background-color: var(--neutral-600);
+}
+.container>p{
+    color: var(--neutral-300);
+    padding: 0.5em;
+    font-size: 0.67em;
+    margin-top: 0.5em;
+}
+
+.container hr{
+    margin-top: 0.2em;
+    height: 1px;
+    background-color: var(--neutral-600);
+    border: none;
+}

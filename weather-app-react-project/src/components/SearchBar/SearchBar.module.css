@@ -1,0 +1,132 @@
+.container {
+  display: flex;
+  align-items: center;
+  position: relative;
+  height: 2.5em;
+  gap: 10px;
+  width: 25em;
+}
+.inputContainer {
+  width: 80%;
+  height: 100%;
+  position: relative;
+}
+
+.inputContainer input {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--border-radius);
+  border: none;
+  padding-left: 3.3em;
+  background-color: var(--neutral-800);
+  color: var(--neutral-100);
+}
+.inputContainer input::placeholder {
+  color: var(--neutral-200);
+}
+
+.inputContainer svg {
+  position: absolute;
+  left: 5%;
+  top: 50%;
+  transform: translate(0, -50%);
+}
+
+.container > button {
+  border-radius: var(--border-radius);
+  background-color: var(--blue-500);
+  color: var(--neutral-0);
+  height: 100%;
+  padding: 0 1em;
+}
+
+.container button:focus-visible {
+  outline: 2px solid var(--blue-500);
+  outline-offset: 2px;
+}
+
+.container button:hover {
+  background-color: var(--blue-700);
+}
+
+.options {
+  background-color: var(--neutral-800);
+  position: absolute;
+  top: 100%;
+  margin-top: 0.5em;
+  border-radius: var(--border-radius);
+  padding: 0.5em;
+  width: 80%;
+  z-index: 100;
+  box-shadow: var(--box-shadow);
+}
+.options button {
+  color: var(--neutral-0);
+  display: block;
+  width: 100%;
+  text-align: start;
+  margin: 0.3em 0;
+  padding: 0.7em 0.5em;
+  border-radius: var(--border-radius);
+  border: var(--border);
+  border-color: transparent;
+  
+}
+.options button:hover {
+  border: var(--border);
+  background-color: var(--neutral-700);
+}
+
+.loading {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.loading span {
+  font-size: 0.8em;
+  font-weight: 400;
+}
+
+.loading svg {
+   animation: rotate 1s linear infinite;
+}
+
+.loading path{
+  fill: var(--neutral-0);
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+
+@media (max-width:610px) {
+  .container{
+    width: 360px;
+    flex-direction: column;
+    height: 6em;
+    align-items: stretch;
+  }
+
+  .options{
+    width: 100%;
+    top: 45%;
+  }
+
+  .inputContainer{
+    width: 100%;
+  }
+}
+
+@media (max-width: 370px) {
+  .container {
+    width: 300px;
+  }
+}

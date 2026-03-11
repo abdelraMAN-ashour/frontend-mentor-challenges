@@ -1,0 +1,68 @@
+.container{
+    margin-top: 2em;
+    color: var(--neutral-0);
+}
+
+.container>h3{
+    margin-bottom: 1em;
+    font-weight: 300;
+}
+
+.daysContainer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card>p{
+    color: var(--neutral-200);
+}
+
+.daysContainer>div{
+    width: 5.5em;
+    padding: 0.5em;
+    text-align: center;
+    height: 7em;
+    border: var(--border);
+    border-radius: var(--border-radius);
+    background-color: var(--neutral-800);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.daysContainer img{
+    width: 2.2em;
+}
+
+.dayTemp{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8em;
+    grid-area: 10px;
+    color: var(--neutral-200);
+}
+
+@media (max-width:1210px) {
+    .daysContainer{
+        gap: 10px;
+    }
+
+    .daysContainer{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+  }
+   .daysContainer .card{
+    width: 100%;
+  }
+}
+
+@media (max-width:910px) {
+  .daysContainer{
+    grid-template-columns: repeat(3,1fr);
+
+  }
+}

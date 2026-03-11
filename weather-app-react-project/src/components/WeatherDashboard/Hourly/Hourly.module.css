@@ -1,0 +1,103 @@
+.container{
+    background-color: var(--neutral-800);
+    width: 100%;
+    border-radius: var(--large-border-radius);
+    height: 35.7em;
+    padding: 1em;
+    color: var(--neutral-0);
+}
+.head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1em;
+}
+
+.hourlyContainer{
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.5em;
+    height: 92%;
+    border-radius: var(--small-border-radius);
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+.hourlyContainer::-webkit-scrollbar {
+  display: none; 
+}
+.hourlyContainer>div{
+    width: 100%;
+    background-color: var(--neutral-700);
+    height: 3.25em;
+    border: var(--border);
+    border-radius: var(--small-border-radius);
+    display: flex;
+    align-items: center;
+    font-weight: 300;
+    gap: 7px;
+    padding-right:1em;
+    margin-bottom: 0.7em;
+}
+
+.hourlyContainer>div:last-child{
+    margin: 0;
+}
+
+.hourlyContainer>div img{
+    width: 2.5em;
+}
+.hourlyContainer>div p:last-child{
+    margin-left: auto;
+}
+
+.menu{
+    position: relative;
+}
+
+.menu>button{
+    background-color: var(--neutral-600);
+    padding: 0.5em 1em;
+    border-radius: var(--small-border-radius);
+    color: var(--neutral-0);
+}
+
+.menu>button path{
+    fill: var(--neutral-0);
+}
+.menu>button svg{
+    margin-left: 0.5em;
+}
+.days{
+    right: 0%;
+    width: 12em;
+    margin-top: 0.7em;
+    background-color: var(--neutral-800);
+    border-radius: var(--border-radius);
+    border: var(--border);
+    padding: 0.5em;
+    display: grid;
+    position: absolute;
+    z-index: 110;
+    box-shadow: var(--box-shadow);
+}
+
+.days>button{
+    border-radius: var(--small-border-radius);
+    text-align: start;
+    padding: 1em 0.5em;
+    color: var(--neutral-0);
+}
+.days>button:hover{
+    background-color: var(--neutral-700);
+}
+
+.activeDay{
+    background-color: var(--neutral-700);
+}
+
+@media (max-width:910px) {
+  .container{
+    width: 100%;
+}
+}
