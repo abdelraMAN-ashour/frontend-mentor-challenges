@@ -1,11 +1,12 @@
 .container {
   position: relative;
   background-color: var(--neutral-800);
-  border-radius: var(--large-border-radius);
-  height: 257px;
+  border-radius: calc(var(--large-border-radius) + 2px ) ;
+  height: 258px;
   display: flex;
   align-items: center;
   justify-content: center;
+  border: var(--border);
 }
 
 .main {
@@ -21,7 +22,6 @@
   top: 0;
   left: 0;
   position: absolute;
-  border: var(--border);
   border-radius: var(--large-border-radius);
 }
 
@@ -150,7 +150,8 @@
 
 @media (max-width: 1220px) {
   .container {
-    height: 193px;
+    height: 194px;
+    border-radius: var(--large-border-radius);
   }
   .infoContainer {
     gap: 10px;
@@ -158,6 +159,9 @@
 }
 
 @media (max-width: 910px) {
+  .container{
+    border-radius: calc( var(--large-border-radius) + 4px);
+  }
   .infoContainer {
     display: grid;
     grid-template-columns: repeat(2, 1fr);

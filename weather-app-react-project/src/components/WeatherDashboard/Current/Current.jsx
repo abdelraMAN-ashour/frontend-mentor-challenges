@@ -35,7 +35,6 @@ export default function Current({ weatherData, location, onShowError, units }) {
     }
   }, [isAM]);
 
-  console.log(isAM)
   data.name = weatherData?.name;
   data.country = weatherData?.country;
 
