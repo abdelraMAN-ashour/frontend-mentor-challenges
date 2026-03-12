@@ -36,6 +36,7 @@ export default function SearchBar({ onSelectCity ,onShowError,onNoSearch}) {
 
   function handleChangeSearch(e) {
     setCurOption(null);
+    if(!show)openMenu();
     setSearchString(e.target.value.trim());
   }
 
@@ -62,7 +63,6 @@ export default function SearchBar({ onSelectCity ,onShowError,onNoSearch}) {
           name="city"
           id="city"
           placeholder="Search for a place..."
-          onFocus={openMenu}
           
         />
       </label>
